@@ -10,7 +10,7 @@ GTACAT is a community-driven meme coin on Solana. No VC. No presale. Just the co
 ### 🔗 Official Links
 
 - **Buy on Pump.fun:** https://pump.fun/coin/FvDxWuK8Wz8XyBpy2Fb3TU8bq9mbPzVMVJBPv6khpump
-- **X / Twitter:** https://x.com/OfficialDevG
+- **X / Twitter:** https://x.com/Official_DevGT
 - **Contract Address (CA):** `FvDxWuK8Wz8XyBpy2Fb3TU8bq9mbPzVMVJBPv6khpump`
 
 ### 📊 Tokenomics
@@ -41,4 +41,4 @@ GTACAT is a community-driven meme coin on Solana. No VC. No presale. Just the co
 
 $GTACAT is a meme coin for more earnings. Crypto is risk. Never invest more than you can afford to lose.
 
-**Built by @OfficialDevG**
+**Built by @Official_DevGT**
